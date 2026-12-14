@@ -1,0 +1,2300 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: true
+dns:
+  enable: true
+  listen: 127.0.0.1:1053
+  ipv6: true
+  prefer-h3: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter-mode: blacklist
+  fake-ip-filter:
+    - localhost
+    - +.localhost
+    - +.lan
+    - +.local
+    - +.home.arpa
+  use-hosts: true
+  use-system-hosts: true
+  respect-rules: true
+  default-nameserver:
+    - https://223.5.5.5/dns-query#DIRECT
+    - https://223.6.6.6/dns-query#DIRECT
+  proxy-server-nameserver:
+    - https://223.5.5.5/dns-query#DIRECT
+    - https://223.6.6.6/dns-query#DIRECT
+  direct-nameserver:
+    - https://223.5.5.5/dns-query#DIRECT
+    - https://doh.pub/dns-query#DIRECT
+  direct-nameserver-follow-policy: false
+  nameserver-policy:
+    geosite:cn:
+      - https://223.5.5.5/dns-query#DIRECT
+      - https://doh.pub/dns-query#DIRECT
+  nameserver:
+    - https://1.1.1.1/dns-query
+    - https://1.0.0.1/dns-query
+proxies:
+  - type: vless
+    name: 荷兰(yudou99.com 玉豆分享)
+    server: 88.210.12.89
+    port: 443
+    uuid: cfc856cf-f830-4f58-889c-11a7af76784e
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: n4k8s2u3p7.kaspers.icu
+    sni: n4k8s2u3p7.kaspers.icu
+    skip-cert-verify: false
+    reality-opts:
+      public-key: cJtOUwICAL-4Ktc_2r7jZBSSHtKJvP9xVLggSPAcXTc
+      short-id: 2e7feb84
+  - type: ss
+    name: 美国(yudou99.com 玉豆分享)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(yudou99.com 玉豆分享)
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 新西兰(yudou99.com 玉豆分享)
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 新西兰(yudou99.com 玉豆分享) (2)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(yudou99.com 玉豆分享) (2)
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(yudou99.com 玉豆分享) (3)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(yudou99.com 玉豆分享) (4)
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(yudou99.com 玉豆分享) (5)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 美国(yudou99.com 玉豆分享) (2)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(yudou99.com 玉豆分享) (6)
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(yudou99.com 玉豆分享) (7)
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(yudou99.com 玉豆分享) (8)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(yudou99.com 玉豆分享) (9)
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(yudou99.com 玉豆分享) (10)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 美国(yudou99.com 玉豆分享) (3)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: trojan
+    name: 美国(yudou99.com 玉豆分享) (4)
+    server: 188.114.96.3
+    port: 2096
+    password: vP!XvZBNdw.e*ddSgmH!
+    udp: true
+    tls: true
+    servername: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+    sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+    skip-cert-verify: false
+    alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /tr/ZFttmjSqvda5ohOQ?ed=2560
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (5)
+    server: 150.241.87.52
+    port: 443
+    uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: pl.galacticworld.online
+    sni: pl.galacticworld.online
+    skip-cert-verify: false
+    client-fingerprint: qq
+    reality-opts:
+      public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
+  - type: vless
+    name: 西班牙(yudou99.com 玉豆分享)
+    server: 150.241.87.52
+    port: 443
+    uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: pl.galacticworld.online
+    sni: pl.galacticworld.online
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (6)
+    server: 188.114.97.6
+    port: 443
+    uuid: c148c68d-aba0-44b8-8f93-ded816246e2c
+    udp: true
+    tls: true
+    servername: zaintest.vuclip.com.r3xxe.eu.cc
+    sni: zaintest.vuclip.com.r3xxe.eu.cc
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /us-gllc
+      headers:
+        Host: zaintest.vuclip.com.r3xxe.eu.cc
+  - type: ss
+    name: 美国(yudou99.com 玉豆分享) (7)
+    server: uk.fusetea.ir
+    port: 154
+    password: PY_FJeygHOGpr_8C-F1gjGLjGJYAiDoL
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: 德国(yudou99.com 玉豆分享)
+    server: 130.78.23.12
+    port: 443
+    uuid: 2b884bbc-5674-4360-a782-62189b5ec314
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: de3.global-cdn.org
+    sni: de3.global-cdn.org
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg
+      short-id: f7d0420b8ab26060
+  - type: trojan
+    name: 美国(yudou99.com 玉豆分享) (8)
+    server: 104.19.9.47
+    port: 2096
+    password: vP!XvZBNdw.e*ddSgmH!
+    udp: true
+    tls: true
+    servername: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
+    sni: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
+    skip-cert-verify: false
+    alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /tr/lqCTAonDgcErIZylZuNyy?ed=2560
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (9)
+    server: 8.35.211.73
+    port: 2087
+    uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
+    udp: true
+    tls: true
+    servername: d39333476.pages.dev
+    sni: d39333476.pages.dev
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /resource
+      headers:
+        Host: d39333476.pages.dev
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (10)
+    server: xray-dmr3b3hy-calm-maple-7.cloady.io
+    port: 443
+    uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+    udp: true
+    tls: true
+    servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+    sni: xray-dmr3b3hy-calm-maple-7.cloady.io
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /0175469f14317d82
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (11)
+    server: 79.182.72.1
+    port: 443
+    uuid: 63752397-93b6-4508-960e-d02af372e220
+    udp: true
+    tls: true
+    servername: 4d4f0et.ee5.safetunn.shop
+    sni: 4d4f0et.ee5.safetunn.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+      short-id: e8295d03424ff37a
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (12)
+    server: xray-dmr3b3hy-calm-maple-7.cloady.io
+    port: 443
+    uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+    udp: true
+    tls: true
+    servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+    sni: xray-dmr3b3hy-calm-maple-7.cloady.io
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /0175469f14317d82
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (13)
+    server: 136.234.36.210
+    port: 443
+    uuid: 81d0613c-8ffe-4771-bc1a-0a04224e8fc0
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: perdelka.belka.tv
+    sni: perdelka.belka.tv
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
+      short-id: a9dc98a7dc87a7dc
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (14)
+    server: 185.228.74.217
+    port: 9096
+    uuid: 604d61ee-b3a2-4f87-ac55-92d088e1b33e
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.starterapp.ru
+    sni: www.starterapp.ru
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA
+      short-id: e535a583
+  - type: ss
+    name: 意大利(yudou99.com 玉豆分享) (11)
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(yudou99.com 玉豆分享) (12)
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (15)
+    server: 159.195.248.130
+    port: 443
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+    udp: true
+    tls: true
+    servername: tvvtvtv.pages.dev
+    sni: tvvtvtv.pages.dev
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: tvvtvtv.pages.dev
+  - type: ss
+    name: 美国(yudou99.com 玉豆分享) (16)
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(yudou99.com 玉豆分享) (13)
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: 俄罗斯(yudou99.com 玉豆分享)
+    server: 80.66.79.158
+    port: 443
+    uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+    udp: true
+    tls: true
+    servername: 90ac46t.msk1.safetunn.shop
+    sni: 90ac46t.msk1.safetunn.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+      short-id: ec25ece1e3a2ca63
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (17)
+    server: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+    port: 443
+    uuid: 04716e85-9051-f320-8d18-a6e4396b80ac
+    udp: true
+    tls: true
+    servername: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+    sni: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /ffeb22b7540ede98
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (18)
+    server: 79.182.72.1
+    port: 443
+    uuid: 63752397-93b6-4508-960e-d02af372e220
+    udp: true
+    tls: true
+    servername: 4d4f0et.ee5.safetunn.shop
+    sni: 4d4f0et.ee5.safetunn.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+      short-id: e8295d03424ff37a
+  - type: vless
+    name: 英国(yudou99.com 玉豆分享)
+    server: 31.76.127.59
+    port: 443
+    uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+    udp: true
+    tls: true
+    servername: v9-eim.pages.dev
+    sni: v9-eim.pages.dev
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (19)
+    server: 179.253.160.59
+    port: 8443
+    uuid: eba1353a-e926-476d-b92b-5370f85467be
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: nl12.zelviroi.org
+    sni: nl12.zelviroi.org
+    skip-cert-verify: false
+    client-fingerprint: edge
+    reality-opts:
+      public-key: awCMX-oqu_IX--GT6zFN730RlDibgKpd6pRFqkZ9SGI
+      short-id: bcc28fb511500088
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (20)
+    server: 35752dr.es1.hopnode.icu
+    port: 25330
+    uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 35752dr.es1.hopnode.icu
+    sni: 35752dr.es1.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+      short-id: d5ecb7f638c7d229
+  - type: vless
+    name: 德国(yudou99.com 玉豆分享) (2)
+    server: 169.40.37.218
+    port: 25330
+    uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 35752dr.es1.hopnode.icu
+    sni: 35752dr.es1.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+      short-id: d5ecb7f638c7d229
+  - type: ss
+    name: 意大利(yudou99.com 玉豆分享) (14)
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: 荷兰(yudou99.com 玉豆分享) (2)
+    server: 165.231.104.218
+    port: 8443
+    uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: api-v2.adhara.gripe
+    sni: api-v2.adhara.gripe
+    skip-cert-verify: false
+    client-fingerprint: firefox
+  - type: vless
+    name: 荷兰(yudou99.com 玉豆分享) (3)
+    server: 165.231.104.218
+    port: 8443
+    uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: api-v2.adhara.gripe
+    sni: api-v2.adhara.gripe
+    skip-cert-verify: false
+    alpn:
+      - h2
+    client-fingerprint: firefox
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (21)
+    server: 71b840t.de40.hopnode.icu
+    port: 443
+    uuid: a083b3b6-40b2-4e56-9a3d-dec544126d22
+    udp: true
+    tls: true
+    servername: 71b840t.de40.hopnode.icu
+    sni: 71b840t.de40.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+      short-id: e572b6579ea525d4
+  - type: vless
+    name: 荷兰(yudou99.com 玉豆分享) (4)
+    server: 165.231.104.218
+    port: 8443
+    uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: api-v2.adhara.gripe
+    sni: api-v2.adhara.gripe
+    skip-cert-verify: false
+    alpn:
+      - h2
+    client-fingerprint: chrome
+  - type: vless
+    name: 荷兰(yudou99.com 玉豆分享) (5)
+    server: 165.231.104.218
+    port: 8443
+    uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: api-v2.adhara.gripe
+    sni: api-v2.adhara.gripe
+    skip-cert-verify: false
+  - type: vless
+    name: 德国(yudou99.com 玉豆分享) (3)
+    server: 35752dr.es1.hopnode.icu
+    port: 25330
+    uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 35752dr.es1.hopnode.icu
+    sni: 35752dr.es1.hopnode.icu
+    skip-cert-verify: false
+    reality-opts:
+      public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+      short-id: d5ecb7f638c7d229
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (22)
+    server: 6eceedt.tr2.safetunn.shop
+    port: 443
+    uuid: 45e66283-51ea-4184-8104-bef27b73b989
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 6eceedt.tr2.safetunn.shop
+    sni: 6eceedt.tr2.safetunn.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+      short-id: 35743ad235e9b7aa
+  - type: vless
+    name: 德国(yudou99.com 玉豆分享) (4)
+    server: 35752dr.es1.hopnode.icu
+    port: 25330
+    uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 35752dr.es1.hopnode.icu
+    sni: 35752dr.es1.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+      short-id: d5ecb7f638c7d229
+  - type: vless
+    name: 德国(yudou99.com 玉豆分享) (5)
+    server: 79.182.72.1
+    port: 443
+    uuid: 63752397-93b6-4508-960e-d02af372e220
+    udp: true
+    tls: true
+    servername: 4d4f0et.ee5.safetunn.shop
+    sni: 4d4f0et.ee5.safetunn.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+      short-id: e8295d03424ff37a
+  - type: vless
+    name: 俄罗斯(yudou99.com 玉豆分享) (2)
+    server: 136.234.36.210
+    port: 443
+    uuid: 81d0613c-8ffe-4771-bc1a-0a04224e8fc0
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: perdelka.belka.tv
+    sni: perdelka.belka.tv
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
+      short-id: a9dc98a7dc87a7dc
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (23)
+    server: 187.55.160.179
+    port: 443
+    uuid: 7ea64823-220c-470d-80f4-ee157299e41f
+    udp: true
+    tls: true
+    servername: alder-fen.cdn.cachefleet.com
+    sni: alder-fen.cdn.cachefleet.com
+    skip-cert-verify: false
+    network: grpc
+    grpc-opts:
+      grpc-service-name: lqf494l6wg00q71y
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (24)
+    server: 89.150.40.253
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: c2a3fcg.de27.hopnode.icu
+    sni: c2a3fcg.de27.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+      short-id: 54a479e84023e8c0
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 7b9452553f64
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (25)
+    server: 196.242.10.27
+    port: 443
+    uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+    udp: true
+    tls: true
+    servername: 8d3887t.nl25.h1clayd.shop
+    sni: 8d3887t.nl25.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+      short-id: 3c32e1d148f1b29c
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (26)
+    server: ridge79.nookandladle.xyz
+    port: 443
+    uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+    udp: true
+    tls: true
+    servername: ridge79.nookandladle.xyz
+    sni: ridge79.nookandladle.xyz
+    skip-cert-verify: false
+    client-fingerprint: safari
+    network: ws
+    ws-opts:
+      path: /api/ridge/r79-nl
+  - type: vless
+    name: 印度(yudou99.com 玉豆分享)
+    server: xray-dmr3b3hy-calm-maple-7.cloady.io
+    port: 443
+    uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+    udp: true
+    tls: true
+    servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+    sni: xray-dmr3b3hy-calm-maple-7.cloady.io
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /0175469f14317d82
+      headers:
+        Host: xray-dmr3b3hy-calm-maple-7.cloady.io
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (27)
+    server: 196.196.148.227
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    udp: true
+    tls: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+    sni: 6d0d3ct.se5.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (28)
+    server: u7.0k0.ccwu.cc
+    port: 443
+    uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+    udp: true
+    tls: true
+    servername: u7.0k0.ccwu.cc
+    sni: u7.0k0.ccwu.cc
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 6ITDJcIE4uVBKjp0J
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (29)
+    server: u5.0k0.ccwu.cc
+    port: 443
+    uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+    udp: true
+    tls: true
+    servername: u5.0k0.ccwu.cc
+    sni: u5.0k0.ccwu.cc
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 6ITDJcIE4uVBKjp0J
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (30)
+    server: u8.0k0.ccwu.cc
+    port: 443
+    uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+    udp: true
+    tls: true
+    servername: u8.0k0.ccwu.cc
+    sni: u8.0k0.ccwu.cc
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 6ITDJcIE4uVBKjp0J
+  - type: trojan
+    name: 美国(yudou99.com 玉豆分享) (31)
+    server: sclass-c2.catcat321.com
+    port: 20003
+    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    udp: true
+    tls: true
+    servername: hk.catxstar.com
+    sni: hk.catxstar.com
+    skip-cert-verify: false
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (32)
+    server: 104.16.10.72
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    sni: jp3.yohototo.top
+    skip-cert-verify: false
+    client-fingerprint: unsafe
+    network: ws
+    ws-opts:
+      path: /tyxyws
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (33)
+    server: 136.148.214.36
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    udp: true
+    tls: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+    sni: 6d0d3ct.se5.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (34)
+    server: 194.147.173.117
+    port: 443
+    uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+    udp: true
+    tls: true
+    servername: uk1.connectsuite.org
+    sni: uk1.connectsuite.org
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /cdn-cgi/ws
+      headers:
+        Host: uk1.connectsuite.org
+  - type: vless
+    name: 荷兰(yudou99.com 玉豆分享) (6)
+    server: 76574ct.nl8.h1clayd.click
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 76574ct.nl8.h1clayd.click
+    sni: 76574ct.nl8.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: safari
+    reality-opts:
+      public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+      short-id: 2ca59bdc5121f921
+  - type: vless
+    name: 俄罗斯(yudou99.com 玉豆分享) (3)
+    server: 85.192.30.179
+    port: 8443
+    uuid: 1f93b2d4-f75b-411a-9142-137601d600f0
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg
+      short-id: abcd
+  - type: vless
+    name: 新加坡(yudou99.com 玉豆分享)
+    server: www.yearn.studio
+    port: 443
+    uuid: 54c268b2-10e4-4e5f-931d-71f3fae3ac26
+    udp: true
+    tls: true
+    servername: www.yearn.studio
+    sni: www.yearn.studio
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    network: ws
+    ws-opts:
+      path: /up
+      headers:
+        Host: d3h.ircloud.space
+      v2ray-http-upgrade: true
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (35)
+    server: y1.00000063.kdns.fr
+    port: 443
+    uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+    udp: true
+    tls: true
+    servername: y1.00000063.kdns.fr
+    sni: y1.00000063.kdns.fr
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 7gazuiNlF8Cimx71D7x
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (36)
+    server: h0.1xu.ccwu.cc
+    port: 443
+    uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+    udp: true
+    tls: true
+    servername: h0.1xu.ccwu.cc
+    sni: h0.1xu.ccwu.cc
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 6ITDJcIE4uVBKjp0J
+  - type: vless
+    name: 香港(yudou99.com 玉豆分享)
+    server: 103.219.195.65
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    sni: jp3.yohototo.top
+    skip-cert-verify: false
+    client-fingerprint: unsafe
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (37)
+    server: 13.141.51.162
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    udp: true
+    tls: true
+    servername: 55661dt.nl9.hopnode.icu
+    sni: 55661dt.nl9.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+      short-id: e1fe01eaac657173
+  - type: vless
+    name: 俄罗斯(yudou99.com 玉豆分享) (4)
+    server: 45.92.143.22
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: 95e489t.pl17.hopnode.icu
+    sni: 95e489t.pl17.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+      short-id: 1463e3da6fb051f8
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (38)
+    server: g2.0000999.kdns.fr
+    port: 443
+    uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+    udp: true
+    tls: true
+    servername: g2.0000999.kdns.fr
+    sni: g2.0000999.kdns.fr
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 7gazuiNlF8Cimx71D7x
+  - type: vless
+    name: 俄罗斯(yudou99.com 玉豆分享) (5)
+    server: 45.92.143.22
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: 95e489t.pl17.hopnode.icu
+    sni: 95e489t.pl17.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+      short-id: 1463e3da6fb051f8
+  - type: vless
+    name: 西班牙(yudou99.com 玉豆分享) (2)
+    server: 196.196.148.227
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    udp: true
+    tls: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+    sni: 6d0d3ct.se5.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+  - type: vmess
+    name: 美国(yudou99.com 玉豆分享) (39)
+    server: 172.66.203.67
+    port: 443
+    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /ws?ed=2048
+      headers:
+        Host: vmess.lbw666.dpdns.org
+  - type: vless
+    name: 俄罗斯(yudou99.com 玉豆分享) (6)
+    server: 45.92.143.22
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: 95e489t.pl17.hopnode.icu
+    sni: 95e489t.pl17.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+      short-id: 1463e3da6fb051f8
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (40)
+    server: y8.00000063.kdns.fr
+    port: 443
+    uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+    udp: true
+    tls: true
+    servername: y8.00000063.kdns.fr
+    sni: y8.00000063.kdns.fr
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 7gazuiNlF8Cimx71D7x
+  - type: vless
+    name: 荷兰(yudou99.com 玉豆分享) (7)
+    server: 6d0d3ct.se5.h1clayd.shop
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    udp: true
+    tls: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+    sni: 6d0d3ct.se5.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+  - type: vless
+    name: 俄罗斯(yudou99.com 玉豆分享) (7)
+    server: 45.92.143.22
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: 95e489t.pl17.hopnode.icu
+    sni: 95e489t.pl17.hopnode.icu
+    skip-cert-verify: false
+    reality-opts:
+      public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+      short-id: 1463e3da6fb051f8
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (41)
+    server: k9.huangshang.hidns.co
+    port: 443
+    uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+    udp: true
+    tls: true
+    servername: k9.huangshang.hidns.co
+    sni: k9.huangshang.hidns.co
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 6ITDJcIE4uVBKjp0J
+  - type: vless
+    name: 西班牙(yudou99.com 玉豆分享) (3)
+    server: 196.196.148.227
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    udp: true
+    tls: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+    sni: 6d0d3ct.se5.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+  - type: vless
+    name: 西班牙(yudou99.com 玉豆分享) (4)
+    server: 196.196.148.227
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    udp: true
+    tls: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+    sni: 6d0d3ct.se5.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (42)
+    server: ch2-7.00000065.kdns.fr
+    port: 443
+    uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+    udp: true
+    tls: true
+    servername: ch2-7.00000065.kdns.fr
+    sni: ch2-7.00000065.kdns.fr
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 7gazuiNlF8Cimx71D7x
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (43)
+    server: g8.0000999.kdns.fr
+    port: 443
+    uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+    udp: true
+    tls: true
+    servername: g8.0000999.kdns.fr
+    sni: g8.0000999.kdns.fr
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 7gazuiNlF8Cimx71D7x
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (44)
+    server: 196.196.148.227
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    udp: true
+    tls: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+    sni: 6d0d3ct.se5.h1clayd.shop
+    skip-cert-verify: false
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (45)
+    server: g1.0000999.kdns.fr
+    port: 443
+    uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+    udp: true
+    tls: true
+    servername: g1.0000999.kdns.fr
+    sni: g1.0000999.kdns.fr
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 7gazuiNlF8Cimx71D7x
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (46)
+    server: k4.huangshang.hidns.co
+    port: 443
+    uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+    udp: true
+    tls: true
+    servername: k4.huangshang.hidns.co
+    sni: k4.huangshang.hidns.co
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 6ITDJcIE4uVBKjp0J
+  - type: vless
+    name: 俄罗斯(yudou99.com 玉豆分享) (8)
+    server: 45.15.179.54
+    port: 443
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    udp: true
+    tls: true
+    servername: bdc5a0t.lt4.h1clayd.click
+    sni: bdc5a0t.lt4.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+      short-id: 0b7a02ad3ef5b4e3
+  - type: vless
+    name: 俄罗斯(yudou99.com 玉豆分享) (9)
+    server: 45.92.143.22
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: 95e489t.pl17.hopnode.icu
+    sni: 95e489t.pl17.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+      short-id: 1463e3da6fb051f8
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (47)
+    server: 45.15.179.54
+    port: 443
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    udp: true
+    tls: true
+    servername: bdc5a0t.lt4.h1clayd.click
+    sni: bdc5a0t.lt4.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+      short-id: 0b7a02ad3ef5b4e3
+  - type: vless
+    name: 德国(yudou99.com 玉豆分享) (6)
+    server: 153.56.230.6
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 0592efg.us8.h1clayd.click
+    sni: 0592efg.us8.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: edge
+    reality-opts:
+      public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+      short-id: bd8f712209a9c283
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 99f2107b03f8
+  - type: vless
+    name: 新加坡(yudou99.com 玉豆分享) (2)
+    server: 43.170.8.95
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    sni: jp3.yohototo.top
+    skip-cert-verify: false
+    client-fingerprint: unsafe
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - type: vless
+    name: 荷兰(yudou99.com 玉豆分享) (8)
+    server: 6d0d3ct.se5.h1clayd.shop
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    udp: true
+    tls: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+    sni: 6d0d3ct.se5.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (48)
+    server: 196.196.148.187
+    port: 443
+    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 33999at.de22.hopnode.icu
+    sni: 33999at.de22.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+      short-id: 217d9020b82aa769
+  - type: vless
+    name: 西班牙(yudou99.com 玉豆分享) (5)
+    server: 196.196.148.85
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 5d0319t.nl7.h1clayd.click
+    sni: 5d0319t.nl7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (49)
+    server: 196.196.148.234
+    port: 443
+    uuid: 45e66283-51ea-4184-8104-bef27b73b989
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 8cc3e3t.us12.safetunn.shop
+    sni: 8cc3e3t.us12.safetunn.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+      short-id: 0fce982486ad9e62
+  - type: vless
+    name: 德国(yudou99.com 玉豆分享) (7)
+    server: 153.56.230.6
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 0592efg.us8.h1clayd.click
+    sni: 0592efg.us8.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+      short-id: bd8f712209a9c283
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 99f2107b03f8
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (50)
+    server: 196.196.148.85
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 5d0319t.nl7.h1clayd.click
+    sni: 5d0319t.nl7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (51)
+    server: 196.196.148.234
+    port: 443
+    uuid: 45e66283-51ea-4184-8104-bef27b73b989
+    udp: true
+    tls: true
+    servername: a67a39g.us12.safetunn.shop
+    sni: a67a39g.us12.safetunn.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+      short-id: 28b99a1914c6d218
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 27275890f08a
+  - type: vless
+    name: 美国(yudou99.com 玉豆分享) (52)
+    server: y7.000006000.xyz
+    port: 443
+    uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+    udp: true
+    tls: true
+    servername: y7.000006000.xyz
+    sni: y7.000006000.xyz
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 7gazuiNlF8Cimx71D7x
+proxy-groups:
+  - name: 🚀 节点选择
+    type: select
+    proxies:
+      - ♻️ 自动选择
+      - DIRECT
+      - 荷兰(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享)
+      - 意大利(yudou99.com 玉豆分享)
+      - 新西兰(yudou99.com 玉豆分享)
+      - 新西兰(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (3)
+      - 意大利(yudou99.com 玉豆分享) (4)
+      - 意大利(yudou99.com 玉豆分享) (5)
+      - 美国(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (6)
+      - 意大利(yudou99.com 玉豆分享) (7)
+      - 意大利(yudou99.com 玉豆分享) (8)
+      - 意大利(yudou99.com 玉豆分享) (9)
+      - 意大利(yudou99.com 玉豆分享) (10)
+      - 美国(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (5)
+      - 西班牙(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (6)
+      - 美国(yudou99.com 玉豆分享) (7)
+      - 德国(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (8)
+      - 美国(yudou99.com 玉豆分享) (9)
+      - 美国(yudou99.com 玉豆分享) (10)
+      - 美国(yudou99.com 玉豆分享) (11)
+      - 美国(yudou99.com 玉豆分享) (12)
+      - 美国(yudou99.com 玉豆分享) (13)
+      - 美国(yudou99.com 玉豆分享) (14)
+      - 意大利(yudou99.com 玉豆分享) (11)
+      - 意大利(yudou99.com 玉豆分享) (12)
+      - 美国(yudou99.com 玉豆分享) (15)
+      - 美国(yudou99.com 玉豆分享) (16)
+      - 意大利(yudou99.com 玉豆分享) (13)
+      - 俄罗斯(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (17)
+      - 美国(yudou99.com 玉豆分享) (18)
+      - 英国(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (19)
+      - 美国(yudou99.com 玉豆分享) (20)
+      - 德国(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (14)
+      - 荷兰(yudou99.com 玉豆分享) (2)
+      - 荷兰(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (21)
+      - 荷兰(yudou99.com 玉豆分享) (4)
+      - 荷兰(yudou99.com 玉豆分享) (5)
+      - 德国(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (22)
+      - 德国(yudou99.com 玉豆分享) (4)
+      - 德国(yudou99.com 玉豆分享) (5)
+      - 俄罗斯(yudou99.com 玉豆分享) (2)
+      - 美国(yudou99.com 玉豆分享) (23)
+      - 美国(yudou99.com 玉豆分享) (24)
+      - 美国(yudou99.com 玉豆分享) (25)
+      - 美国(yudou99.com 玉豆分享) (26)
+      - 印度(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (27)
+      - 美国(yudou99.com 玉豆分享) (28)
+      - 美国(yudou99.com 玉豆分享) (29)
+      - 美国(yudou99.com 玉豆分享) (30)
+      - 美国(yudou99.com 玉豆分享) (31)
+      - 美国(yudou99.com 玉豆分享) (32)
+      - 美国(yudou99.com 玉豆分享) (33)
+      - 美国(yudou99.com 玉豆分享) (34)
+      - 荷兰(yudou99.com 玉豆分享) (6)
+      - 俄罗斯(yudou99.com 玉豆分享) (3)
+      - 新加坡(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (35)
+      - 美国(yudou99.com 玉豆分享) (36)
+      - 香港(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (37)
+      - 俄罗斯(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (38)
+      - 俄罗斯(yudou99.com 玉豆分享) (5)
+      - 西班牙(yudou99.com 玉豆分享) (2)
+      - 美国(yudou99.com 玉豆分享) (39)
+      - 俄罗斯(yudou99.com 玉豆分享) (6)
+      - 美国(yudou99.com 玉豆分享) (40)
+      - 荷兰(yudou99.com 玉豆分享) (7)
+      - 俄罗斯(yudou99.com 玉豆分享) (7)
+      - 美国(yudou99.com 玉豆分享) (41)
+      - 西班牙(yudou99.com 玉豆分享) (3)
+      - 西班牙(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (42)
+      - 美国(yudou99.com 玉豆分享) (43)
+      - 美国(yudou99.com 玉豆分享) (44)
+      - 美国(yudou99.com 玉豆分享) (45)
+      - 美国(yudou99.com 玉豆分享) (46)
+      - 俄罗斯(yudou99.com 玉豆分享) (8)
+      - 俄罗斯(yudou99.com 玉豆分享) (9)
+      - 美国(yudou99.com 玉豆分享) (47)
+      - 德国(yudou99.com 玉豆分享) (6)
+      - 新加坡(yudou99.com 玉豆分享) (2)
+      - 荷兰(yudou99.com 玉豆分享) (8)
+      - 美国(yudou99.com 玉豆分享) (48)
+      - 西班牙(yudou99.com 玉豆分享) (5)
+      - 美国(yudou99.com 玉豆分享) (49)
+      - 德国(yudou99.com 玉豆分享) (7)
+      - 美国(yudou99.com 玉豆分享) (50)
+      - 美国(yudou99.com 玉豆分享) (51)
+      - 美国(yudou99.com 玉豆分享) (52)
+  - name: ♻️ 自动选择
+    type: url-test
+    proxies:
+      - 荷兰(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享)
+      - 意大利(yudou99.com 玉豆分享)
+      - 新西兰(yudou99.com 玉豆分享)
+      - 新西兰(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (3)
+      - 意大利(yudou99.com 玉豆分享) (4)
+      - 意大利(yudou99.com 玉豆分享) (5)
+      - 美国(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (6)
+      - 意大利(yudou99.com 玉豆分享) (7)
+      - 意大利(yudou99.com 玉豆分享) (8)
+      - 意大利(yudou99.com 玉豆分享) (9)
+      - 意大利(yudou99.com 玉豆分享) (10)
+      - 美国(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (5)
+      - 西班牙(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (6)
+      - 美国(yudou99.com 玉豆分享) (7)
+      - 德国(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (8)
+      - 美国(yudou99.com 玉豆分享) (9)
+      - 美国(yudou99.com 玉豆分享) (10)
+      - 美国(yudou99.com 玉豆分享) (11)
+      - 美国(yudou99.com 玉豆分享) (12)
+      - 美国(yudou99.com 玉豆分享) (13)
+      - 美国(yudou99.com 玉豆分享) (14)
+      - 意大利(yudou99.com 玉豆分享) (11)
+      - 意大利(yudou99.com 玉豆分享) (12)
+      - 美国(yudou99.com 玉豆分享) (15)
+      - 美国(yudou99.com 玉豆分享) (16)
+      - 意大利(yudou99.com 玉豆分享) (13)
+      - 俄罗斯(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (17)
+      - 美国(yudou99.com 玉豆分享) (18)
+      - 英国(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (19)
+      - 美国(yudou99.com 玉豆分享) (20)
+      - 德国(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (14)
+      - 荷兰(yudou99.com 玉豆分享) (2)
+      - 荷兰(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (21)
+      - 荷兰(yudou99.com 玉豆分享) (4)
+      - 荷兰(yudou99.com 玉豆分享) (5)
+      - 德国(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (22)
+      - 德国(yudou99.com 玉豆分享) (4)
+      - 德国(yudou99.com 玉豆分享) (5)
+      - 俄罗斯(yudou99.com 玉豆分享) (2)
+      - 美国(yudou99.com 玉豆分享) (23)
+      - 美国(yudou99.com 玉豆分享) (24)
+      - 美国(yudou99.com 玉豆分享) (25)
+      - 美国(yudou99.com 玉豆分享) (26)
+      - 印度(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (27)
+      - 美国(yudou99.com 玉豆分享) (28)
+      - 美国(yudou99.com 玉豆分享) (29)
+      - 美国(yudou99.com 玉豆分享) (30)
+      - 美国(yudou99.com 玉豆分享) (31)
+      - 美国(yudou99.com 玉豆分享) (32)
+      - 美国(yudou99.com 玉豆分享) (33)
+      - 美国(yudou99.com 玉豆分享) (34)
+      - 荷兰(yudou99.com 玉豆分享) (6)
+      - 俄罗斯(yudou99.com 玉豆分享) (3)
+      - 新加坡(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (35)
+      - 美国(yudou99.com 玉豆分享) (36)
+      - 香港(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (37)
+      - 俄罗斯(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (38)
+      - 俄罗斯(yudou99.com 玉豆分享) (5)
+      - 西班牙(yudou99.com 玉豆分享) (2)
+      - 美国(yudou99.com 玉豆分享) (39)
+      - 俄罗斯(yudou99.com 玉豆分享) (6)
+      - 美国(yudou99.com 玉豆分享) (40)
+      - 荷兰(yudou99.com 玉豆分享) (7)
+      - 俄罗斯(yudou99.com 玉豆分享) (7)
+      - 美国(yudou99.com 玉豆分享) (41)
+      - 西班牙(yudou99.com 玉豆分享) (3)
+      - 西班牙(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (42)
+      - 美国(yudou99.com 玉豆分享) (43)
+      - 美国(yudou99.com 玉豆分享) (44)
+      - 美国(yudou99.com 玉豆分享) (45)
+      - 美国(yudou99.com 玉豆分享) (46)
+      - 俄罗斯(yudou99.com 玉豆分享) (8)
+      - 俄罗斯(yudou99.com 玉豆分享) (9)
+      - 美国(yudou99.com 玉豆分享) (47)
+      - 德国(yudou99.com 玉豆分享) (6)
+      - 新加坡(yudou99.com 玉豆分享) (2)
+      - 荷兰(yudou99.com 玉豆分享) (8)
+      - 美国(yudou99.com 玉豆分享) (48)
+      - 西班牙(yudou99.com 玉豆分享) (5)
+      - 美国(yudou99.com 玉豆分享) (49)
+      - 德国(yudou99.com 玉豆分享) (7)
+      - 美国(yudou99.com 玉豆分享) (50)
+      - 美国(yudou99.com 玉豆分享) (51)
+      - 美国(yudou99.com 玉豆分享) (52)
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🌍 国外媒体
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - ♻️ 自动选择
+      - 🎯 全球直连
+      - 荷兰(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享)
+      - 意大利(yudou99.com 玉豆分享)
+      - 新西兰(yudou99.com 玉豆分享)
+      - 新西兰(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (3)
+      - 意大利(yudou99.com 玉豆分享) (4)
+      - 意大利(yudou99.com 玉豆分享) (5)
+      - 美国(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (6)
+      - 意大利(yudou99.com 玉豆分享) (7)
+      - 意大利(yudou99.com 玉豆分享) (8)
+      - 意大利(yudou99.com 玉豆分享) (9)
+      - 意大利(yudou99.com 玉豆分享) (10)
+      - 美国(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (5)
+      - 西班牙(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (6)
+      - 美国(yudou99.com 玉豆分享) (7)
+      - 德国(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (8)
+      - 美国(yudou99.com 玉豆分享) (9)
+      - 美国(yudou99.com 玉豆分享) (10)
+      - 美国(yudou99.com 玉豆分享) (11)
+      - 美国(yudou99.com 玉豆分享) (12)
+      - 美国(yudou99.com 玉豆分享) (13)
+      - 美国(yudou99.com 玉豆分享) (14)
+      - 意大利(yudou99.com 玉豆分享) (11)
+      - 意大利(yudou99.com 玉豆分享) (12)
+      - 美国(yudou99.com 玉豆分享) (15)
+      - 美国(yudou99.com 玉豆分享) (16)
+      - 意大利(yudou99.com 玉豆分享) (13)
+      - 俄罗斯(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (17)
+      - 美国(yudou99.com 玉豆分享) (18)
+      - 英国(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (19)
+      - 美国(yudou99.com 玉豆分享) (20)
+      - 德国(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (14)
+      - 荷兰(yudou99.com 玉豆分享) (2)
+      - 荷兰(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (21)
+      - 荷兰(yudou99.com 玉豆分享) (4)
+      - 荷兰(yudou99.com 玉豆分享) (5)
+      - 德国(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (22)
+      - 德国(yudou99.com 玉豆分享) (4)
+      - 德国(yudou99.com 玉豆分享) (5)
+      - 俄罗斯(yudou99.com 玉豆分享) (2)
+      - 美国(yudou99.com 玉豆分享) (23)
+      - 美国(yudou99.com 玉豆分享) (24)
+      - 美国(yudou99.com 玉豆分享) (25)
+      - 美国(yudou99.com 玉豆分享) (26)
+      - 印度(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (27)
+      - 美国(yudou99.com 玉豆分享) (28)
+      - 美国(yudou99.com 玉豆分享) (29)
+      - 美国(yudou99.com 玉豆分享) (30)
+      - 美国(yudou99.com 玉豆分享) (31)
+      - 美国(yudou99.com 玉豆分享) (32)
+      - 美国(yudou99.com 玉豆分享) (33)
+      - 美国(yudou99.com 玉豆分享) (34)
+      - 荷兰(yudou99.com 玉豆分享) (6)
+      - 俄罗斯(yudou99.com 玉豆分享) (3)
+      - 新加坡(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (35)
+      - 美国(yudou99.com 玉豆分享) (36)
+      - 香港(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (37)
+      - 俄罗斯(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (38)
+      - 俄罗斯(yudou99.com 玉豆分享) (5)
+      - 西班牙(yudou99.com 玉豆分享) (2)
+      - 美国(yudou99.com 玉豆分享) (39)
+      - 俄罗斯(yudou99.com 玉豆分享) (6)
+      - 美国(yudou99.com 玉豆分享) (40)
+      - 荷兰(yudou99.com 玉豆分享) (7)
+      - 俄罗斯(yudou99.com 玉豆分享) (7)
+      - 美国(yudou99.com 玉豆分享) (41)
+      - 西班牙(yudou99.com 玉豆分享) (3)
+      - 西班牙(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (42)
+      - 美国(yudou99.com 玉豆分享) (43)
+      - 美国(yudou99.com 玉豆分享) (44)
+      - 美国(yudou99.com 玉豆分享) (45)
+      - 美国(yudou99.com 玉豆分享) (46)
+      - 俄罗斯(yudou99.com 玉豆分享) (8)
+      - 俄罗斯(yudou99.com 玉豆分享) (9)
+      - 美国(yudou99.com 玉豆分享) (47)
+      - 德国(yudou99.com 玉豆分享) (6)
+      - 新加坡(yudou99.com 玉豆分享) (2)
+      - 荷兰(yudou99.com 玉豆分享) (8)
+      - 美国(yudou99.com 玉豆分享) (48)
+      - 西班牙(yudou99.com 玉豆分享) (5)
+      - 美国(yudou99.com 玉豆分享) (49)
+      - 德国(yudou99.com 玉豆分享) (7)
+      - 美国(yudou99.com 玉豆分享) (50)
+      - 美国(yudou99.com 玉豆分享) (51)
+      - 美国(yudou99.com 玉豆分享) (52)
+  - name: 📲 电报信息
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - 荷兰(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享)
+      - 意大利(yudou99.com 玉豆分享)
+      - 新西兰(yudou99.com 玉豆分享)
+      - 新西兰(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (3)
+      - 意大利(yudou99.com 玉豆分享) (4)
+      - 意大利(yudou99.com 玉豆分享) (5)
+      - 美国(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (6)
+      - 意大利(yudou99.com 玉豆分享) (7)
+      - 意大利(yudou99.com 玉豆分享) (8)
+      - 意大利(yudou99.com 玉豆分享) (9)
+      - 意大利(yudou99.com 玉豆分享) (10)
+      - 美国(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (5)
+      - 西班牙(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (6)
+      - 美国(yudou99.com 玉豆分享) (7)
+      - 德国(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (8)
+      - 美国(yudou99.com 玉豆分享) (9)
+      - 美国(yudou99.com 玉豆分享) (10)
+      - 美国(yudou99.com 玉豆分享) (11)
+      - 美国(yudou99.com 玉豆分享) (12)
+      - 美国(yudou99.com 玉豆分享) (13)
+      - 美国(yudou99.com 玉豆分享) (14)
+      - 意大利(yudou99.com 玉豆分享) (11)
+      - 意大利(yudou99.com 玉豆分享) (12)
+      - 美国(yudou99.com 玉豆分享) (15)
+      - 美国(yudou99.com 玉豆分享) (16)
+      - 意大利(yudou99.com 玉豆分享) (13)
+      - 俄罗斯(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (17)
+      - 美国(yudou99.com 玉豆分享) (18)
+      - 英国(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (19)
+      - 美国(yudou99.com 玉豆分享) (20)
+      - 德国(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (14)
+      - 荷兰(yudou99.com 玉豆分享) (2)
+      - 荷兰(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (21)
+      - 荷兰(yudou99.com 玉豆分享) (4)
+      - 荷兰(yudou99.com 玉豆分享) (5)
+      - 德国(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (22)
+      - 德国(yudou99.com 玉豆分享) (4)
+      - 德国(yudou99.com 玉豆分享) (5)
+      - 俄罗斯(yudou99.com 玉豆分享) (2)
+      - 美国(yudou99.com 玉豆分享) (23)
+      - 美国(yudou99.com 玉豆分享) (24)
+      - 美国(yudou99.com 玉豆分享) (25)
+      - 美国(yudou99.com 玉豆分享) (26)
+      - 印度(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (27)
+      - 美国(yudou99.com 玉豆分享) (28)
+      - 美国(yudou99.com 玉豆分享) (29)
+      - 美国(yudou99.com 玉豆分享) (30)
+      - 美国(yudou99.com 玉豆分享) (31)
+      - 美国(yudou99.com 玉豆分享) (32)
+      - 美国(yudou99.com 玉豆分享) (33)
+      - 美国(yudou99.com 玉豆分享) (34)
+      - 荷兰(yudou99.com 玉豆分享) (6)
+      - 俄罗斯(yudou99.com 玉豆分享) (3)
+      - 新加坡(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (35)
+      - 美国(yudou99.com 玉豆分享) (36)
+      - 香港(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (37)
+      - 俄罗斯(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (38)
+      - 俄罗斯(yudou99.com 玉豆分享) (5)
+      - 西班牙(yudou99.com 玉豆分享) (2)
+      - 美国(yudou99.com 玉豆分享) (39)
+      - 俄罗斯(yudou99.com 玉豆分享) (6)
+      - 美国(yudou99.com 玉豆分享) (40)
+      - 荷兰(yudou99.com 玉豆分享) (7)
+      - 俄罗斯(yudou99.com 玉豆分享) (7)
+      - 美国(yudou99.com 玉豆分享) (41)
+      - 西班牙(yudou99.com 玉豆分享) (3)
+      - 西班牙(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (42)
+      - 美国(yudou99.com 玉豆分享) (43)
+      - 美国(yudou99.com 玉豆分享) (44)
+      - 美国(yudou99.com 玉豆分享) (45)
+      - 美国(yudou99.com 玉豆分享) (46)
+      - 俄罗斯(yudou99.com 玉豆分享) (8)
+      - 俄罗斯(yudou99.com 玉豆分享) (9)
+      - 美国(yudou99.com 玉豆分享) (47)
+      - 德国(yudou99.com 玉豆分享) (6)
+      - 新加坡(yudou99.com 玉豆分享) (2)
+      - 荷兰(yudou99.com 玉豆分享) (8)
+      - 美国(yudou99.com 玉豆分享) (48)
+      - 西班牙(yudou99.com 玉豆分享) (5)
+      - 美国(yudou99.com 玉豆分享) (49)
+      - 德国(yudou99.com 玉豆分享) (7)
+      - 美国(yudou99.com 玉豆分享) (50)
+      - 美国(yudou99.com 玉豆分享) (51)
+      - 美国(yudou99.com 玉豆分享) (52)
+  - name: Ⓜ️ 微软服务
+    type: select
+    proxies:
+      - 🎯 全球直连
+      - 🚀 节点选择
+      - 荷兰(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享)
+      - 意大利(yudou99.com 玉豆分享)
+      - 新西兰(yudou99.com 玉豆分享)
+      - 新西兰(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (3)
+      - 意大利(yudou99.com 玉豆分享) (4)
+      - 意大利(yudou99.com 玉豆分享) (5)
+      - 美国(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (6)
+      - 意大利(yudou99.com 玉豆分享) (7)
+      - 意大利(yudou99.com 玉豆分享) (8)
+      - 意大利(yudou99.com 玉豆分享) (9)
+      - 意大利(yudou99.com 玉豆分享) (10)
+      - 美国(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (5)
+      - 西班牙(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (6)
+      - 美国(yudou99.com 玉豆分享) (7)
+      - 德国(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (8)
+      - 美国(yudou99.com 玉豆分享) (9)
+      - 美国(yudou99.com 玉豆分享) (10)
+      - 美国(yudou99.com 玉豆分享) (11)
+      - 美国(yudou99.com 玉豆分享) (12)
+      - 美国(yudou99.com 玉豆分享) (13)
+      - 美国(yudou99.com 玉豆分享) (14)
+      - 意大利(yudou99.com 玉豆分享) (11)
+      - 意大利(yudou99.com 玉豆分享) (12)
+      - 美国(yudou99.com 玉豆分享) (15)
+      - 美国(yudou99.com 玉豆分享) (16)
+      - 意大利(yudou99.com 玉豆分享) (13)
+      - 俄罗斯(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (17)
+      - 美国(yudou99.com 玉豆分享) (18)
+      - 英国(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (19)
+      - 美国(yudou99.com 玉豆分享) (20)
+      - 德国(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (14)
+      - 荷兰(yudou99.com 玉豆分享) (2)
+      - 荷兰(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (21)
+      - 荷兰(yudou99.com 玉豆分享) (4)
+      - 荷兰(yudou99.com 玉豆分享) (5)
+      - 德国(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (22)
+      - 德国(yudou99.com 玉豆分享) (4)
+      - 德国(yudou99.com 玉豆分享) (5)
+      - 俄罗斯(yudou99.com 玉豆分享) (2)
+      - 美国(yudou99.com 玉豆分享) (23)
+      - 美国(yudou99.com 玉豆分享) (24)
+      - 美国(yudou99.com 玉豆分享) (25)
+      - 美国(yudou99.com 玉豆分享) (26)
+      - 印度(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (27)
+      - 美国(yudou99.com 玉豆分享) (28)
+      - 美国(yudou99.com 玉豆分享) (29)
+      - 美国(yudou99.com 玉豆分享) (30)
+      - 美国(yudou99.com 玉豆分享) (31)
+      - 美国(yudou99.com 玉豆分享) (32)
+      - 美国(yudou99.com 玉豆分享) (33)
+      - 美国(yudou99.com 玉豆分享) (34)
+      - 荷兰(yudou99.com 玉豆分享) (6)
+      - 俄罗斯(yudou99.com 玉豆分享) (3)
+      - 新加坡(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (35)
+      - 美国(yudou99.com 玉豆分享) (36)
+      - 香港(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (37)
+      - 俄罗斯(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (38)
+      - 俄罗斯(yudou99.com 玉豆分享) (5)
+      - 西班牙(yudou99.com 玉豆分享) (2)
+      - 美国(yudou99.com 玉豆分享) (39)
+      - 俄罗斯(yudou99.com 玉豆分享) (6)
+      - 美国(yudou99.com 玉豆分享) (40)
+      - 荷兰(yudou99.com 玉豆分享) (7)
+      - 俄罗斯(yudou99.com 玉豆分享) (7)
+      - 美国(yudou99.com 玉豆分享) (41)
+      - 西班牙(yudou99.com 玉豆分享) (3)
+      - 西班牙(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (42)
+      - 美国(yudou99.com 玉豆分享) (43)
+      - 美国(yudou99.com 玉豆分享) (44)
+      - 美国(yudou99.com 玉豆分享) (45)
+      - 美国(yudou99.com 玉豆分享) (46)
+      - 俄罗斯(yudou99.com 玉豆分享) (8)
+      - 俄罗斯(yudou99.com 玉豆分享) (9)
+      - 美国(yudou99.com 玉豆分享) (47)
+      - 德国(yudou99.com 玉豆分享) (6)
+      - 新加坡(yudou99.com 玉豆分享) (2)
+      - 荷兰(yudou99.com 玉豆分享) (8)
+      - 美国(yudou99.com 玉豆分享) (48)
+      - 西班牙(yudou99.com 玉豆分享) (5)
+      - 美国(yudou99.com 玉豆分享) (49)
+      - 德国(yudou99.com 玉豆分享) (7)
+      - 美国(yudou99.com 玉豆分享) (50)
+      - 美国(yudou99.com 玉豆分享) (51)
+      - 美国(yudou99.com 玉豆分享) (52)
+  - name: 🍎 苹果服务
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - 荷兰(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享)
+      - 意大利(yudou99.com 玉豆分享)
+      - 新西兰(yudou99.com 玉豆分享)
+      - 新西兰(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (3)
+      - 意大利(yudou99.com 玉豆分享) (4)
+      - 意大利(yudou99.com 玉豆分享) (5)
+      - 美国(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (6)
+      - 意大利(yudou99.com 玉豆分享) (7)
+      - 意大利(yudou99.com 玉豆分享) (8)
+      - 意大利(yudou99.com 玉豆分享) (9)
+      - 意大利(yudou99.com 玉豆分享) (10)
+      - 美国(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (5)
+      - 西班牙(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (6)
+      - 美国(yudou99.com 玉豆分享) (7)
+      - 德国(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (8)
+      - 美国(yudou99.com 玉豆分享) (9)
+      - 美国(yudou99.com 玉豆分享) (10)
+      - 美国(yudou99.com 玉豆分享) (11)
+      - 美国(yudou99.com 玉豆分享) (12)
+      - 美国(yudou99.com 玉豆分享) (13)
+      - 美国(yudou99.com 玉豆分享) (14)
+      - 意大利(yudou99.com 玉豆分享) (11)
+      - 意大利(yudou99.com 玉豆分享) (12)
+      - 美国(yudou99.com 玉豆分享) (15)
+      - 美国(yudou99.com 玉豆分享) (16)
+      - 意大利(yudou99.com 玉豆分享) (13)
+      - 俄罗斯(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (17)
+      - 美国(yudou99.com 玉豆分享) (18)
+      - 英国(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (19)
+      - 美国(yudou99.com 玉豆分享) (20)
+      - 德国(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (14)
+      - 荷兰(yudou99.com 玉豆分享) (2)
+      - 荷兰(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (21)
+      - 荷兰(yudou99.com 玉豆分享) (4)
+      - 荷兰(yudou99.com 玉豆分享) (5)
+      - 德国(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (22)
+      - 德国(yudou99.com 玉豆分享) (4)
+      - 德国(yudou99.com 玉豆分享) (5)
+      - 俄罗斯(yudou99.com 玉豆分享) (2)
+      - 美国(yudou99.com 玉豆分享) (23)
+      - 美国(yudou99.com 玉豆分享) (24)
+      - 美国(yudou99.com 玉豆分享) (25)
+      - 美国(yudou99.com 玉豆分享) (26)
+      - 印度(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (27)
+      - 美国(yudou99.com 玉豆分享) (28)
+      - 美国(yudou99.com 玉豆分享) (29)
+      - 美国(yudou99.com 玉豆分享) (30)
+      - 美国(yudou99.com 玉豆分享) (31)
+      - 美国(yudou99.com 玉豆分享) (32)
+      - 美国(yudou99.com 玉豆分享) (33)
+      - 美国(yudou99.com 玉豆分享) (34)
+      - 荷兰(yudou99.com 玉豆分享) (6)
+      - 俄罗斯(yudou99.com 玉豆分享) (3)
+      - 新加坡(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (35)
+      - 美国(yudou99.com 玉豆分享) (36)
+      - 香港(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (37)
+      - 俄罗斯(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (38)
+      - 俄罗斯(yudou99.com 玉豆分享) (5)
+      - 西班牙(yudou99.com 玉豆分享) (2)
+      - 美国(yudou99.com 玉豆分享) (39)
+      - 俄罗斯(yudou99.com 玉豆分享) (6)
+      - 美国(yudou99.com 玉豆分享) (40)
+      - 荷兰(yudou99.com 玉豆分享) (7)
+      - 俄罗斯(yudou99.com 玉豆分享) (7)
+      - 美国(yudou99.com 玉豆分享) (41)
+      - 西班牙(yudou99.com 玉豆分享) (3)
+      - 西班牙(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (42)
+      - 美国(yudou99.com 玉豆分享) (43)
+      - 美国(yudou99.com 玉豆分享) (44)
+      - 美国(yudou99.com 玉豆分享) (45)
+      - 美国(yudou99.com 玉豆分享) (46)
+      - 俄罗斯(yudou99.com 玉豆分享) (8)
+      - 俄罗斯(yudou99.com 玉豆分享) (9)
+      - 美国(yudou99.com 玉豆分享) (47)
+      - 德国(yudou99.com 玉豆分享) (6)
+      - 新加坡(yudou99.com 玉豆分享) (2)
+      - 荷兰(yudou99.com 玉豆分享) (8)
+      - 美国(yudou99.com 玉豆分享) (48)
+      - 西班牙(yudou99.com 玉豆分享) (5)
+      - 美国(yudou99.com 玉豆分享) (49)
+      - 德国(yudou99.com 玉豆分享) (7)
+      - 美国(yudou99.com 玉豆分享) (50)
+      - 美国(yudou99.com 玉豆分享) (51)
+      - 美国(yudou99.com 玉豆分享) (52)
+  - name: 🎯 全球直连
+    type: select
+    proxies:
+      - DIRECT
+      - 🚀 节点选择
+      - ♻️ 自动选择
+  - name: 🛑 全球拦截
+    type: select
+    proxies:
+      - REJECT
+      - DIRECT
+  - name: 🍃 应用净化
+    type: select
+    proxies:
+      - REJECT
+      - DIRECT
+  - name: 🐟 漏网之鱼
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - ♻️ 自动选择
+      - 荷兰(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享)
+      - 意大利(yudou99.com 玉豆分享)
+      - 新西兰(yudou99.com 玉豆分享)
+      - 新西兰(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (3)
+      - 意大利(yudou99.com 玉豆分享) (4)
+      - 意大利(yudou99.com 玉豆分享) (5)
+      - 美国(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (6)
+      - 意大利(yudou99.com 玉豆分享) (7)
+      - 意大利(yudou99.com 玉豆分享) (8)
+      - 意大利(yudou99.com 玉豆分享) (9)
+      - 意大利(yudou99.com 玉豆分享) (10)
+      - 美国(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (5)
+      - 西班牙(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (6)
+      - 美国(yudou99.com 玉豆分享) (7)
+      - 德国(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (8)
+      - 美国(yudou99.com 玉豆分享) (9)
+      - 美国(yudou99.com 玉豆分享) (10)
+      - 美国(yudou99.com 玉豆分享) (11)
+      - 美国(yudou99.com 玉豆分享) (12)
+      - 美国(yudou99.com 玉豆分享) (13)
+      - 美国(yudou99.com 玉豆分享) (14)
+      - 意大利(yudou99.com 玉豆分享) (11)
+      - 意大利(yudou99.com 玉豆分享) (12)
+      - 美国(yudou99.com 玉豆分享) (15)
+      - 美国(yudou99.com 玉豆分享) (16)
+      - 意大利(yudou99.com 玉豆分享) (13)
+      - 俄罗斯(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (17)
+      - 美国(yudou99.com 玉豆分享) (18)
+      - 英国(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (19)
+      - 美国(yudou99.com 玉豆分享) (20)
+      - 德国(yudou99.com 玉豆分享) (2)
+      - 意大利(yudou99.com 玉豆分享) (14)
+      - 荷兰(yudou99.com 玉豆分享) (2)
+      - 荷兰(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (21)
+      - 荷兰(yudou99.com 玉豆分享) (4)
+      - 荷兰(yudou99.com 玉豆分享) (5)
+      - 德国(yudou99.com 玉豆分享) (3)
+      - 美国(yudou99.com 玉豆分享) (22)
+      - 德国(yudou99.com 玉豆分享) (4)
+      - 德国(yudou99.com 玉豆分享) (5)
+      - 俄罗斯(yudou99.com 玉豆分享) (2)
+      - 美国(yudou99.com 玉豆分享) (23)
+      - 美国(yudou99.com 玉豆分享) (24)
+      - 美国(yudou99.com 玉豆分享) (25)
+      - 美国(yudou99.com 玉豆分享) (26)
+      - 印度(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (27)
+      - 美国(yudou99.com 玉豆分享) (28)
+      - 美国(yudou99.com 玉豆分享) (29)
+      - 美国(yudou99.com 玉豆分享) (30)
+      - 美国(yudou99.com 玉豆分享) (31)
+      - 美国(yudou99.com 玉豆分享) (32)
+      - 美国(yudou99.com 玉豆分享) (33)
+      - 美国(yudou99.com 玉豆分享) (34)
+      - 荷兰(yudou99.com 玉豆分享) (6)
+      - 俄罗斯(yudou99.com 玉豆分享) (3)
+      - 新加坡(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (35)
+      - 美国(yudou99.com 玉豆分享) (36)
+      - 香港(yudou99.com 玉豆分享)
+      - 美国(yudou99.com 玉豆分享) (37)
+      - 俄罗斯(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (38)
+      - 俄罗斯(yudou99.com 玉豆分享) (5)
+      - 西班牙(yudou99.com 玉豆分享) (2)
+      - 美国(yudou99.com 玉豆分享) (39)
+      - 俄罗斯(yudou99.com 玉豆分享) (6)
+      - 美国(yudou99.com 玉豆分享) (40)
+      - 荷兰(yudou99.com 玉豆分享) (7)
+      - 俄罗斯(yudou99.com 玉豆分享) (7)
+      - 美国(yudou99.com 玉豆分享) (41)
+      - 西班牙(yudou99.com 玉豆分享) (3)
+      - 西班牙(yudou99.com 玉豆分享) (4)
+      - 美国(yudou99.com 玉豆分享) (42)
+      - 美国(yudou99.com 玉豆分享) (43)
+      - 美国(yudou99.com 玉豆分享) (44)
+      - 美国(yudou99.com 玉豆分享) (45)
+      - 美国(yudou99.com 玉豆分享) (46)
+      - 俄罗斯(yudou99.com 玉豆分享) (8)
+      - 俄罗斯(yudou99.com 玉豆分享) (9)
+      - 美国(yudou99.com 玉豆分享) (47)
+      - 德国(yudou99.com 玉豆分享) (6)
+      - 新加坡(yudou99.com 玉豆分享) (2)
+      - 荷兰(yudou99.com 玉豆分享) (8)
+      - 美国(yudou99.com 玉豆分享) (48)
+      - 西班牙(yudou99.com 玉豆分享) (5)
+      - 美国(yudou99.com 玉豆分享) (49)
+      - 德国(yudou99.com 玉豆分享) (7)
+      - 美国(yudou99.com 玉豆分享) (50)
+      - 美国(yudou99.com 玉豆分享) (51)
+      - 美国(yudou99.com 玉豆分享) (52)
+rule-providers:
+  LocalAreaNetwork:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list
+    path: ./rules/LocalAreaNetwork.list
+    interval: 86400
+  BanAD:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list
+    path: ./rules/BanAD.list
+    interval: 86400
+  BanProgramAD:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list
+    path: ./rules/BanProgramAD.list
+    interval: 86400
+  GoogleCN:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/GoogleCN.list
+    path: ./rules/GoogleCN.list
+    interval: 86400
+  SteamCN:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/SteamCN.list
+    path: ./rules/SteamCN.list
+    interval: 86400
+  Microsoft:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Microsoft.list
+    path: ./rules/Microsoft.list
+    interval: 86400
+  Apple:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Apple.list
+    path: ./rules/Apple.list
+    interval: 86400
+  ProxyMedia:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list
+    path: ./rules/ProxyMedia.list
+    interval: 86400
+  Telegram:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Telegram.list
+    path: ./rules/Telegram.list
+    interval: 86400
+  ProxyLite:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyLite.list
+    path: ./rules/ProxyLite.list
+    interval: 86400
+  ChinaDomain:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list
+    path: ./rules/ChinaDomain.list
+    interval: 86400
+  ChinaCompanyIp:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaCompanyIp.list
+    path: ./rules/ChinaCompanyIp.list
+    interval: 86400
+rules:
+  - DOMAIN-SUFFIX,nodebuf.com,🚀 节点选择
+  - RULE-SET,LocalAreaNetwork,🎯 全球直连
+  - RULE-SET,BanAD,🛑 全球拦截
+  - RULE-SET,BanProgramAD,🍃 应用净化
+  - RULE-SET,GoogleCN,🎯 全球直连
+  - RULE-SET,SteamCN,🎯 全球直连
+  - RULE-SET,Microsoft,Ⓜ️ 微软服务
+  - RULE-SET,Apple,🍎 苹果服务
+  - RULE-SET,ProxyMedia,🌍 国外媒体
+  - RULE-SET,Telegram,📲 电报信息
+  - RULE-SET,ProxyLite,🚀 节点选择
+  - RULE-SET,ChinaDomain,🎯 全球直连
+  - RULE-SET,ChinaCompanyIp,🎯 全球直连
+  - GEOIP,CN,🎯 全球直连
+  - MATCH,🐟 漏网之鱼
